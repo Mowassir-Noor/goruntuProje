@@ -1,0 +1,16 @@
+sinif,ham_etiket,kayit
+Botnet,Bot,1956
+BruteForce,FTP-Patator,7935
+BruteForce,SSH-Patator,5897
+DDoS,DDoS,128025
+Diger,Heartbleed,11
+Diger,Infiltration,36
+DoS,DoS GoldenEye,10293
+DoS,DoS Hulk,230123
+DoS,DoS Slowhttptest,5499
+DoS,DoS slowloris,5796
+Normal,BENIGN,2271118
+PortScan,PortScan,158804
+WebAttack,Web Attack  Brute Force,1507
+WebAttack,Web Attack  Sql Injection,21
+WebAttack,Web Attack  XSS,652

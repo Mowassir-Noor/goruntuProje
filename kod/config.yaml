@@ -1,0 +1,29 @@
+# Tüm deney ayarları (raporun 2.2 bölümündeki tablo ile aynı başlangıç değerleri)
+veri:
+  klasor: veri/GeneratedLabelledFlows   # CSV dosyalarının klasörü (alt klasörler de taranır)
+  dosya_deseni: "*.csv"
+  gun_once: true            # CICIDS2017/2018 tarihleri gün/ay/yıl
+  ogleden_sonra_duzelt: true  # CSV'lerde AM/PM yok: 01-07 arası saatler öğleden sonradır
+pencere:
+  uzunluk: 32
+  adim: 32                  # 32 = örtüşmesiz
+  grup_pencere: 5           # bir grup = aynı akıştan art arda 5 pencerelik kayıt
+  min_saldiri_orani: 0.5    # altında kalan karışık pencereler atılır
+  sinif_basina_en_cok: 1500 # dengesizliği ve süreyi sınırlar (Normal için ayrıca)
+  normal_en_cok: 3000
+  en_az_pencere: 30         # daha az penceresi olan sınıf çok sınıflı deneye alınmaz
+bolme:
+  oranlar: [0.70, 0.15, 0.15]
+  akis_zaman_asimi_sn: 120  # CICFlowMeter akış zaman aşımı; sızıntı denetiminde kullanılır
+  tohum: 42                 # sınıf başına üst sınırda pencere seçimi
+goruntu:
+  boyut: 32
+  rp_esik_adaylari: [0.05, 0.10, 0.20, 0.30]
+  rp_secim_epoch: 8
+egitim:
+  batch_size: 32
+  epoch: 30
+  ogrenme_orani: 0.001
+  tohumlar: [42, 43, 44]
+  paralel_islem: 4
+cikti: sonuclar

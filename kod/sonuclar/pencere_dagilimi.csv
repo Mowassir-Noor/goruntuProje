@@ -1,0 +1,8 @@
+sinif,egitim,dogrulama,test
+Normal,2100,450,450
+DDoS,1050,225,225
+DoS,1050,225,225
+PortScan,1050,225,225
+Botnet,45,7,4
+BruteForce,303,67,63
+WebAttack,72,13,15

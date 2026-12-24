@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+kod/veri/
+kod/sonuclar/goruntu/
+kod/sonuclar/kosular/
